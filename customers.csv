@@ -1,0 +1,11 @@
+customer_id,customer_name,city,state,signup_date
+C001,Rahul Sharma,Delhi,Delhi,2023-05-10
+C002,Aditi Verma,Mumbai,Maharashtra,2023-04-20
+C003,Vikas Kumar,Bangalore,Karnataka,2022-12-11
+C004,Neha Singh,Hyderabad,Telangana,2023-01-04
+C005,Rohit Gupta,Pune,Maharashtra,2022-11-09
+C006,Priya Das,Kolkata,West Bengal,2023-06-02
+C007,Aman Yadav,Chennai,Tamil Nadu,2023-02-19
+C008,Meera Joshi,Ahmedabad,Gujarat,2023-03-14
+C009,Harshit Jain,Jaipur,Rajasthan,2022-09-29
+C010,Nikita Rao,Indore,Madhya Pradesh,2023-05-01
